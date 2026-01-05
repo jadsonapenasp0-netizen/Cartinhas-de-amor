@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cartinhas de Amor 💖</title>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--rosa:#ff9acb;--rosa-escuro:#ff6fb1;--branco:#fff;--fundo:#ffe6f1}
+*{box-sizing:border-box}
+body{margin:0;font-family:Poppins;background:linear-gradient(180deg,#ffe6f1,#ffd1e6);min-height:100vh}
+.header{padding:20px;text-align:center;font-family:Pacifico;font-size:28px;color:#ff4f9a}
+.nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding-bottom:10px}
+.nav button{border:none;border-radius:999px;padding:8px 14px;background:var(--rosa);color:#fff;font-weight:700;cursor:pointer;box-shadow:0 6px 16px rgba(255,105,180,.35)}
+.nav button.active{background:var(--rosa-escuro)}
+.page{display:none;padding:16px}
+.page.active{display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.card{background:#fff;border-radius:20px;padding:14px;box-shadow:0 10px 25px rgba(255,105,180,.25);position:relative;overflow:hidden}
+.card::after{content:'💗';position:absolute;right:10px;bottom:10px;font-size:22px;opacity:.6}
+.kitty{width:100%;height:110px;border-radius:14px;background:linear-gradient(135deg,#ffd1e6,#fff);display:flex;align-items:center;justify-content:center;font-size:48px}
+.title{font-weight:700;color:#ff4f9a;margin:8px 0 6px}
+.text{font-size:13px;color:#444}
+.footer{padding:16px;text-align:center;font-size:12px;color:#ff4f9a}
+.heart{position:fixed;bottom:-20px;animation:float 6s linear infinite;font-size:18px;opacity:.7}
+@keyframes float{to{transform:translateY(-110vh);opacity:0}}
+</style>
+</head>
+<body>
+<div class="header">Cartinhas de Amor 💕 Hello Kitty</div>
+<div class="nav">
+  <button class="active" onclick="openPage('p1',this)">Cartinhas</button>
+  <button onclick="openPage('p2',this)">Mensagens</button>
+  <button onclick="openPage('p3',this)">Promessas</button>
+</div>
+
+<div id="p1" class="page active">
+  <div class="grid">
+    <div class="card">
+      <div class="kitty"><img src="https://upload.wikimedia.org/wikipedia/en/0/05/Hello_Kitty_character_portrait.png" style="height:100%;object-fit:contain"></div>
+      <div class="title">Para Você</div>
+      <div class="text">Cada batida do meu coração carrega um pedacinho do carinho que nasceu toda vez que pensei em você. É um sentimento calmo, sincero e cheio de cuidado, daqueles que aquecem por dentro e fazem o dia ficar mais bonito.</div>
+    </div>
+    <div class="card">
+      <div class="kitty">🌸🐱</div>
+      <div class="title">Doçura</div>
+      <div class="text">Seu sorriso tem um jeito especial de deixar o dia mais leve. Quando lembro dele, o mundo parece mais gentil, mais calmo e cheio de pequenas esperanças que só existem porque você existe.</div>
+    </div>
+    <div class="card">
+      <div class="kitty">💝🐱</div>
+      <div class="title">Cuidado</div>
+      <div class="text">Gosto de cuidar de você nos detalhes: nas palavras gentis, nos pensamentos bons e no desejo sincero de te ver bem. Cuidar de você é uma forma silenciosa, mas muito verdadeira, de amar.</div>
+    </div>
+  </div>
+</div>
+
+<div id="p2" class="page">
+  <div class="grid">
+    <div class="card">
+      <div class="kitty">💗🐱</div>
+      <div class="title">Mensagem</div>
+      <div class="text">Você é aquela paz que chega devagar, sem fazer barulho, e quando percebo, já ficou. Uma paz que acalma, conforta e faz o coração se sentir em casa.</div>
+    </div>
+    <div class="card">
+      <div class="kitty">✨🐱</div>
+      <div class="title">Carinho</div>
+      <div class="text">Mesmo quando estamos longe, penso em você com um sorriso bobo no rosto. É um pensamento leve, cheio de carinho, que surge do nada e deixa tudo mais bonito.</div>
+    </div>
+    <div class="card">
+      <div class="kitty">🌷🐱</div>
+      <div class="title">Afeto</div>
+      <div class="text">O amor mora nos detalhes simples: em lembrar de você sem motivo, em desejar que seu dia seja bom e em guardar seu nome com cuidado dentro do coração.</div>
+    </div>
+  </div>
+</div>
+
+<div id="p3" class="page">
+  <div class="grid">
+    <div class="card">
+      <div class="kitty">🤍🐱</div>
+      <div class="title">Promessa</div>
+      <div class="text">Prometo sempre agir com respeito, cuidado e palavras sinceras. Prometo ser alguém que soma, que acolhe e que nunca brinca com sentimentos.</div>
+    </div>
+    <div class="card">
+      <div class="kitty">🎈🐱</div>
+      <div class="title">Presença</div>
+      <div class="text">Estar presente é uma das formas mais bonitas de amar. É ouvir, apoiar, respeitar e estar ali, mesmo nos dias silenciosos.</div>
+    </div>
+    <div class="card">
+      <div class="kitty">🌼🐱</div>
+      <div class="title">Esperança</div>
+      <div class="text">Que nossos dias sejam leves, cheios de carinho, compreensão e pequenas alegrias. Que o amor seja sempre um lugar seguro para nós.</div>
+    </div>
+  </div>
+</div>
+
+<div class="footer">Feito com carinho 💖</div>
+
+<script>
+function openPage(id,btn){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));btn.classList.add('active')}
+setInterval(()=>{const h=document.createElement('div');h.className='heart';h.style.left=Math.random()*100+'vw';h.textContent=['💗','💖','💕','💘'][Math.floor(Math.random()*4)];document.body.appendChild(h);setTimeout(()=>h.remove(),6000)},700)
+</script>
+</body>
+</html>
